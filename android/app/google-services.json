@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "927192188743",
+    "project_id": "assayment00",
+    "storage_bucket": "assayment00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927192188743:android:01b547d453a00f85596e62",
+        "android_client_info": {
+          "package_name": "com.example.assayment00"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDeUf5Eex-RE14JnP3H8gj8oY812ShLXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

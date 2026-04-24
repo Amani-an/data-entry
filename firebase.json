@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "assayment00",
+          "appId": "1:927192188743:android:01b547d453a00f85596e62",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "assayment00",
+          "configurations": {
+            "android": "1:927192188743:android:01b547d453a00f85596e62",
+            "ios": "1:927192188743:ios:d1b9ca4e0d51d83e596e62",
+            "macos": "1:927192188743:ios:d1b9ca4e0d51d83e596e62",
+            "web": "1:927192188743:web:1f890ea9ca738328596e62",
+            "windows": "1:927192188743:web:1596acdd99c46ec1596e62"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "assayment00",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

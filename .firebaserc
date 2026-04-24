@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "assayment00"
+  },
+  "targets": {
+    "assayment00": {
+      "hosting": {
+        "assayment00": [
+          "assayment00firebase",
+          "deploy"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
